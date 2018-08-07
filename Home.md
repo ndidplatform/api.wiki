@@ -27,39 +27,3 @@
 |20014|"accessor_id" is required for mode 3|/identity|
 |20015|"secret" is required for mode 3|/identity|
 |20016|"idp_id_list" is required for mode 1|/identity|
-|20015|"secret" is required for mode 3|/identity|
-|20015|"secret" is required for mode 3|/identity|
-|20015|"secret" is required for mode 3|/identity|
-|20015|"secret" is required for mode 3|/identity|
-|20015|"secret" is required for mode 3|/identity|
-
-```
-{ error: { code: 20003, message: 'Body validation failed' },
-  details:
-   { valid: false,
-     errors:
-      [ { keyword: 'pattern',
-          dataPath: '.error_url',
-          schemaPath: 'defs#/definitions/url/pattern',
-          params: { pattern: '^(https?)://' },
-          message: 'should match pattern "^(https?)://"' },
-        { keyword: 'format',
-          dataPath: '.error_url',
-          schemaPath: 'defs#/definitions/url/format',
-          params: { format: 'uri' },
-          message: 'should match format "uri"' } ] } }
-```
-**Resolution:** This can mean that a required field or parameter has not been provided, the value supplied is invalid. Please check your request body to ensure the value is not malformed
-
-***
-
-**Response error :** Service ID could not be found (25018)
-
-**Response Message:**
-```
-{ type: 'add_or_update_service_result',
-  success: false,
-  reference_id: 'c21ad122-f3d7-4653-b376-b103265e8319',
-  error: { code: 25018, message: 'Service ID could not be found' } }
-```
-**Resolution:** This can mean that a required field or parameter has not been provided, the value supplied is invalid. Please check your request body to ensure the value is not malformed
