@@ -18,9 +18,9 @@
 |20005|No IdP found.|/rp/requests/{namespace}/{identifier}|
 |20006|Not enough IdP (the number of IdPs found is less than minimum IdP needed).|/rp/requests/{namespace}/{identifier}|
 |20007|Unable to parse body.|/service/{service_id}|
-|20008|External service: Sign with node key test failed.||
-|20009|External service: Sign with node master key test failed.||
-|20010|External service: Decrypt with node key test failed.||
+|20008|External service: Sign with node key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20009|External service: Sign with node master key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20010|External service: Decrypt with node key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
 |20011|Accessor public key for the input accessor ID could not be found.|/idp/response|
 |20012|Request ID could not be found.|/idp/response<br>/as/data/{request_id}/{service_id}|
 |20013|This namespace is not registered by NDID.|/identity|
@@ -46,11 +46,11 @@
 |20037|Unknown data request (This node may has not yet received data request from RP or the request does not concern this node).|/as/data/{request_id}/{service_id}|
 |20038|Unknown consent request (This node may has not yet received consent request from RP or the request does not concern this node).|/idp/response|
 |20039|Service ID could not be found in data request list of the request.|/as/data/{request_id}/{service_id}|
-|20040|Invalid or malformed key format.||
-|20041|Unsupported key type. Only RSA is allowed.||
-|20042|Key type mismatched. Provided key type does not match with given key.||
+|20040|Invalid or malformed key format.|/identity<br>/node/update|
+|20041|Unsupported key type. Only RSA is allowed.|/identity<br>/node/update|
+|20042|Key type mismatched. Provided key type does not match with given key.|/identity<br>/node/update|
 |20043|Some AS IDs in some services in data request list do not provide the requested service.|/rp/requests/{namespace}/{identifier}|
-|20044|RSA key length is too short. Must be at least 2048-bit.||
+|20044|RSA key length is too short. Must be at least 2048-bit.|/identity<br>/node/update|
 
 
 # Error from callback response
