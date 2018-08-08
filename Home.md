@@ -66,10 +66,134 @@
   }
 }
 ```
-
-| Type | Code | Message | API |
-| ---- | ---- | ------- | --- |
-|response_result|20025<br>20026| Request is already closed.<br>Request is already timed out.|/idp/response|
-|send_data_result|20025<br>20026| Request is already closed.<br>Request is already timed out.|/as/data/{request_id}/{service_id}|
-|create_identity_request_result|10014| Cannot sign with accessor key by callback |/identity|
-|error (AS)|20032<br>20033<br>20034<br>20035| Invalid HTTP response status code<br>Cannot parse string to JSON<br>Missing data in AS data response<br>Invalid data type in AS data response. Expected string.|AS client response invalid HTTP status code from /service/{service_id}<br>AS client response HTTP status code 200 with data from /service/{service_id}|
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Code</th>
+      <th>Message</th>
+      <th>API</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- create_request_result -->
+    <tr>
+      <td>create_request_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- close_request_result -->
+    <tr>
+      <td>close_request_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- create_identity_request_result -->
+    <tr>
+      <td>create_identity_request_result</td>
+      <td>10014</td>
+      <td>Cannot sign with accessor key by callback</td>
+      <td>/identity</td>
+    </tr>
+    <!-- response_result -->
+    <tr>
+      <td rowspan=2>response_result</td>
+      <td>20025</td>
+      <td>Request is already closed.</td>
+      <td rowspan=2>/idp/response</td>
+    </tr>
+    <tr>
+      <td>20026</td>
+      <td>Request is already timed out.</td>
+    </tr>
+    <!-- add_or_update_service_result -->
+    <tr>
+      <td>add_or_update_service_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- send_data_result -->
+    <tr>
+      <td rowspan=2>send_data_result</td>
+      <td>20025</td>
+      <td>Request is already closed.</td>
+      <td rowspan=2>/as/data/{request_id}/{service_id}</td>
+    </tr>
+    <tr>
+      <td>20026</td>
+      <td>Request is already timed out.</td>
+    </tr>
+    <!-- error (RP) -->
+    <tr>
+      <td>error (RP)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- error (IdP) -->
+    <tr>
+      <td>error (IdP)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- error (AS) -->
+    <tr>
+      <td rowspan=4>error (AS)</td>
+      <td>20032</td>
+      <td>Invalid HTTP response status code.</td>
+      <td>AS client response invalid HTTP status code from /service/{service_id}</td>
+    </tr>
+    <tr>
+      <td>20033</td>
+      <td>Cannot parse string to JSON.</td>
+      <td rowspan=3>AS client response HTTP status code 200 with data from /service/{service_id}</td>
+    </tr>
+    <tr>
+      <td>20034</td>
+      <td>Missing data in AS data response.</td>
+    </tr>
+    <tr>
+      <td>20035</td>
+      <td>Invalid data type in AS data response. Expected string.</td>
+    </tr>
+    <!-- update_node_result -->
+    <tr>
+      <td>update_node_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- update_ial_result -->
+    <tr>
+      <td>update_ial_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- add_accessor_request_result-->
+    <tr>
+      <td>add_accessor_request_result</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- create_identity_result v1 only-->
+    <tr>
+      <td>create_identity_result (API v1 only)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- add_accessor_result v1 only-->
+    <tr>
+      <td>add_accessor_result (API v1 only)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
