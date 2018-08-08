@@ -30,15 +30,15 @@
 |20017|Provided AS list is less than minimum AS needed (length of "as_id_list" is less than "min_as").|/rp/requests/{namespace}/{identifier}|
 |20018|Duplicate service ID in data request list.|/rp/requests/{namespace}/{identifier}|
 |20019|Already created an identity for this user.|/identity|
-|20020|An identity for this user could not be found. It may have not been created yet.|/identity/{namespace}/{identifier}/accessors, /identity/{namespace}/{identifier}/ial|
-|20021|Specified ial exceeds maximum ial capability.|/identity, /identity/{namespace}/{identifier}/ial|
+|20020|An identity for this user could not be found. It may have not been created yet.|/identity/{namespace}/{identifier}/accessors <br> /identity/{namespace}/{identifier}/ial|
+|20021|Specified ial exceeds maximum ial capability.|/identity <br> /identity/{namespace}/{identifier}/ial|
 |20022|"min_ial" or "min_aal" too low for some services requested.|/rp/requests/{namespace}/{identifier}|
 |20023|Some arguments is missing.|/as/service/{service_id}|
 |20024|Not enough AS (the number of AS offer the service is less than minimum AS needed).|/rp/requests/{namespace}/{identifier}|
 |20025|Request is already closed.||
 |20026|Request is already timed out.||
 |20027|Invalid cipher suite.||
-|20028|Invalid accessor signature.|/idp/response, response from /idp/accessor/sign with Invalid accessor ?signature|
+|20028|Invalid accessor signature.|/idp/response <br> response from /idp/accessor/sign with Invalid accessor signature?|
 |20029|Malformed secret format.|/idp/response|
 |20030|Duplicate accessor ID.|/identity|
 |20031|Request could not be found / This node has not received the request from message queue.|/idp/response|
@@ -73,6 +73,8 @@
 
 | Type | Code | Message | API |
 | ---- | ---- | ------- | --- |
-|response_result|20025| Request is already closed.||
-|send_data_result|20025| Request is already closed.||
+|response_result|20025<br>20026| Request is already closed.<br>Request is already timed out.|/idp/response|
+|send_data_result|20025<br>20026| Request is already closed.<br>Request is already timed out.|/as/data/{request_id}/{service_id}|
+|create_identity_request_result|10014| Cannot sign with accessor key by callback |/identity|
+|error (AS)|20032| Invalid HTTP response status code |response status code 200 from /service/{service_id}|
 
