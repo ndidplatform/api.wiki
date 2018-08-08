@@ -66,6 +66,7 @@
   }
 }
 ```
+**Error codes and message are sent to clients**
 <table>
   <thead>
     <tr>
