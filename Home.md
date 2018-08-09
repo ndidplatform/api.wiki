@@ -51,7 +51,7 @@
 |20042|Key type mismatched. Provided key type does not match with given key.|/identity<br>/node/update|
 |20043|Some AS IDs in some services in data request list do not provide the requested service.|/rp/requests/{namespace}/{identifier}|
 |20044|RSA key length is too short. Must be at least 2048-bit.|/identity<br>/node/update|
-
+|20045|Request for this reference ID is already created.|/rp/requests/{namespace}/{identifier}|
 
 # Error from callback response
 **Example callback response:**
