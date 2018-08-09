@@ -37,7 +37,7 @@
 |20024|Not enough AS (the number of AS offer the service is less than minimum AS needed).|/rp/requests/{namespace}/{identifier}|
 |20025|Request is already closed.|/idp/response<br>/as/data/{request_id}/{service_id}|
 |20026|Request is already timed out.|/idp/response<br>/as/data/{request_id}/{service_id}|
-|20027|Invalid cipher suite.||
+|20027|Invalid cipher suite.|/identity|
 |20028|Invalid accessor signature.|/idp/response|
 |20029|Malformed secret format.|/idp/response|
 |20030|Duplicate accessor ID.|/identity|
