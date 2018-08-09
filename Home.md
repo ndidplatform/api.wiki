@@ -108,9 +108,9 @@
     <!-- add_or_update_service_result -->
     <tr>
       <td>add_or_update_service_result</td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>25018<br>25028</td>
+      <td>Service ID could not be found.<br>Unauthorized to register a service (NDID may have not granted you the right to register this service).</td>
+      <td>/as/service/{service_id}</td>
     </tr>
     <!-- send_data_result -->
     <tr>
