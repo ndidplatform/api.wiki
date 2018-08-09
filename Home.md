@@ -100,14 +100,10 @@
     </tr>
     <!-- response_result -->
     <tr>
-      <td rowspan=2>response_result</td>
-      <td>20025</td>
-      <td>Request is already closed.</td>
-      <td rowspan=2>/idp/response</td>
-    </tr>
-    <tr>
-      <td>20026</td>
-      <td>Request is already timed out.</td>
+      <td>response_result</td>
+      <td>20025<br>20026</td>
+      <td>Request is already closed.<br>Request is already timed out.</td>
+      <td>/idp/response</td>
     </tr>
     <!-- add_or_update_service_result -->
     <tr>
@@ -118,14 +114,10 @@
     </tr>
     <!-- send_data_result -->
     <tr>
-      <td rowspan=2>send_data_result</td>
-      <td>20025</td>
-      <td>Request is already closed.</td>
-      <td rowspan=2>/as/data/{request_id}/{service_id}</td>
-    </tr>
-    <tr>
-      <td>20026</td>
-      <td>Request is already timed out.</td>
+      <td>send_data_result</td>
+      <td>20025<br>20026</td>
+      <td>Request is already closed.<br>Request is already timed out.</td>
+      <td>/as/data/{request_id}/{service_id}</td>
     </tr>
     <!-- error (RP) -->
     <tr>
@@ -143,23 +135,15 @@
     </tr>
     <!-- error (AS) -->
     <tr>
-      <td rowspan=4>error (AS)</td>
+      <td rowspan=2>error (AS)</td>
       <td>20032</td>
       <td>Invalid HTTP response status code.</td>
       <td>AS client response invalid HTTP status code from /service/{service_id}</td>
     </tr>
     <tr>
-      <td>20033</td>
-      <td>Cannot parse string to JSON.</td>
-      <td rowspan=3>AS client response HTTP status code 200 with data from /service/{service_id}</td>
-    </tr>
-    <tr>
-      <td>20034</td>
-      <td>Missing data in AS data response.</td>
-    </tr>
-    <tr>
-      <td>20035</td>
-      <td>Invalid data type in AS data response. Expected string.</td>
+      <td>20033<br>20034<br>20035</td>
+      <td>Cannot parse string to JSON.<br>Missing data in AS data response.<br>Invalid data type in AS data response. Expected string.</td>
+      <td>AS client response HTTP status code 200 with data from /service/{service_id}</td>
     </tr>
     <!-- update_node_result -->
     <tr>
