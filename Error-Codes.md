@@ -80,9 +80,9 @@
     <!-- create_request_result -->
     <tr>
       <td>create_request_result</td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>25007</td>
+      <td>Not enough token to make a transaction</td>
+      <td>/rp/requests/{namespace}/{identifier}</td>
     </tr>
     <!-- close_request_result -->
     <tr>
