@@ -18,9 +18,9 @@
 |20005|No IdP found.|/rp/requests/{namespace}/{identifier}|
 |20006|Not enough IdP (the number of IdPs found is less than minimum IdP needed).|/rp/requests/{namespace}/{identifier}|
 |20007|Unable to parse body.|/service/{service_id}|
-|20008|External service: Sign with node key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
-|20009|External service: Sign with node master key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
-|20010|External service: Decrypt with node key test failed.|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20008|External service: Sign with node key test failed. Node public key could not be found. This node may have not been registered with NDID.|/node/register_callback (API v1)<br>/node/callback|
+|20009|External service: Sign with node master key test failed. Node master public key could not be found. This node may have not been registered with NDID.|/node/register_callback_master (API v1)<br>/node/callback|
+|20010|External service: Decrypt with node key test failed. Node public key could not be found. This node may have not been registered with NDID.|/node/register_callback (API v1)<br>/node/callback|
 |20011|Accessor public key for the input accessor ID could not be found.|/idp/response|
 |20012|Request ID could not be found.|/idp/response<br>/as/data/{request_id}/{service_id}|
 |20013|This namespace is not registered by NDID.|/identity|
@@ -52,6 +52,15 @@
 |20043|Some AS IDs in some services in data request list do not provide the requested service.|/rp/requests/{namespace}/{identifier}|
 |20044|RSA key length is too short. Must be at least 2048-bit.|/identity<br>/node/update|
 |20045|Request for this reference ID is in progress.|/identity<br>/rp/requests/{namespace}/{identifier}|
+|20046|External service: Receive mismatched message after decrypt|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20047|External service: Cannot connect to external decrypt service or receive malform response|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20048|External service: Cannot parse JSON response (Decrypted Message)|/node/register_callback (API v1)<br>/node/register_callback_master (API v1)<br>/node/callback|
+|20049|External service: Receive invalid signature|/node/register_callback (API v1)<br>/node/callback|
+|20050|External service: Cannot connect to external sign service or receive malform response|/node/register_callback (API v1)<br>/node/callback|
+|20051|External service: Cannot parse JSON response (Signature node key) |/node/register_callback (API v1)<br>/node/callback|
+|20052|External service: Receive invalid signature for master|/node/register_callback_master (API v1)<br>/node/callback|
+|20053|External service: Cannot connect to external master sign service or receive malform response|/node/register_callback_master (API v1)<br>/node/callback|
+|20054|External service: Cannot parse JSON response (Signature master key)|/node/register_callback_master (API v1)<br>/node/callback|
 
 # Error from callback response
 **Example callback response:**
