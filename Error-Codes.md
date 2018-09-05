@@ -61,6 +61,8 @@
 |20052|External service: Receive invalid signature for master|/node/register_callback_master (API v1)<br>/node/callback|
 |20053|External service: Cannot connect to external master sign service or receive malform response|/node/register_callback_master (API v1)<br>/node/callback|
 |20054|External service: Cannot parse JSON response (Signature master key)|/node/register_callback_master (API v1)<br>/node/callback|
+|20055|IAL is less than request's minimum IAL|/idp/response|
+|20056|AAL is less than request's minimum AAL|/idp/response|
 
 # Error from callback response
 **Example callback response:**
