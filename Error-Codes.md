@@ -12,9 +12,9 @@
 
 | Code | Message | API |
 | ---- | ------- | --- |
-|[20002](https://github.com/ndidplatform/api/wiki/20002)| Query string validation failed.||
-|[20003](https://github.com/ndidplatform/api/wiki/20003)| Body validation failed.||
-|[20004](https://github.com/ndidplatform/api/wiki/20004)| Provided IdP list is less than minimum IdP needed (length of "idp_id_list" is less than "min_idp").|/rp/requests/{namespace}/{identifier}|
+|20002| Query string validation failed.||
+|20003| Body validation failed.||
+|20004| Provided IdP list is less than minimum IdP needed (length of "idp_id_list" is less than "min_idp").|/rp/requests/{namespace}/{identifier}|
 |20005|No IdP found.|/rp/requests/{namespace}/{identifier}|
 |20006|Not enough IdP (the number of IdPs found is less than minimum IdP needed).|/rp/requests/{namespace}/{identifier}|
 |20007|Unable to parse body.|/service/{service_id}|
