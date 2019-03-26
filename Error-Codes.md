@@ -1,4 +1,7 @@
 # Error response
+
+***Please note that error codes listed here might be outdated. We will revise this page soon.***
+
 **Example response:**
 ```
 {
