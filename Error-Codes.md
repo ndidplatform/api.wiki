@@ -1,6 +1,6 @@
 # Error response
 
-***Please note that error codes listed here might be outdated. You can also look at the [source code](https://github.com/ndidplatform/api/blob/master/ndid-error/type.js) for an always up-to-date list ***
+***Please note that error codes listed here might be outdated. You can also look at the [source code](https://github.com/ndidplatform/api/blob/master/ndid-error/type.js) for an always up-to-date list***
 
 **Example response:**
 ```
